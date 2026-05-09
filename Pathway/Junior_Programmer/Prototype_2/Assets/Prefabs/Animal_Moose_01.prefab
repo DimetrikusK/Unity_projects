@@ -656,6 +656,8 @@ GameObject:
   - component: {fileID: 8658657066883675013}
   - component: {fileID: 5650865995182376005}
   - component: {fileID: 246110530536454718}
+  - component: {fileID: 422205943584947509}
+  - component: {fileID: 8477427532208475048}
   m_Layer: 0
   m_Name: Animal_Moose_01
   m_TagString: Untagged
@@ -672,7 +674,7 @@ Transform:
   m_GameObject: {fileID: 7202027468493799076}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: -15.23, y: -0.00000042999113, z: 15.07}
+  m_LocalPosition: {x: -5.4657917, y: -0.0000005165555, z: 18.49578}
   m_LocalScale: {x: 11, y: 11, z: 11}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -722,7 +724,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e17797af2a22eaa4ea895bd2b80d323d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
-  speed: 15
+  speed: 11
 --- !u!114 &246110530536454718
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -735,6 +737,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd21a6e74b810194cbe294ed31d087e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &422205943584947509
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7202027468493799076}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.17576654, y: 0.5630987, z: 0.50090885}
+  m_Center: {x: 0.012122485, y: 0.21845107, z: 0.053789966}
+--- !u!114 &8477427532208475048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7202027468493799076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3004e3f10bb7394e9db430bf532e9b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &7527706628302927054
 GameObject:
   m_ObjectHideFlags: 0

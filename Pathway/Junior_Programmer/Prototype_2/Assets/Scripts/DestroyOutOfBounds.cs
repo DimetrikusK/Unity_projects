@@ -10,12 +10,16 @@ public class DestroyOutOfBounds : MonoBehaviour
     }
     void Update()
     {
+        //Уничтожение снаряда при выходе за игровое полу.
         if (transform.position.z > topBound)
         {
             Destroy(gameObject);
         }
+
+        //Уничтожение цели при выходе за игровое поле. При Уничтожении цели - конец игры.
         else if (transform.position.z < lowerBound)
         {
+            Debug.Log("Game Over!");
             Destroy(gameObject);
         }
     }

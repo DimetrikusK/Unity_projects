@@ -1535,6 +1535,8 @@ GameObject:
   - component: {fileID: 6376273951526069656}
   - component: {fileID: 6139337079869355687}
   - component: {fileID: 8990754061326771364}
+  - component: {fileID: 1092018046407699149}
+  - component: {fileID: -7069782742856482728}
   m_Layer: 0
   m_Name: Animal_Cow_Brown
   m_TagString: Untagged
@@ -1551,7 +1553,7 @@ Transform:
   m_GameObject: {fileID: 8139927821039908489}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 16.86, y: -0.00000033646165, z: 16.189999}
+  m_LocalPosition: {x: -12.844501, y: 0.00000041693693, z: 19.643217}
   m_LocalScale: {x: 0.09, y: 0.09, z: 0.09}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1605,6 +1607,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd21a6e74b810194cbe294ed31d087e8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &1092018046407699149
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8139927821039908489}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 11.582205, y: 34.17171, z: 51.025547}
+  m_Center: {x: 1.3280126, y: 16.585854, z: -1.5196534}
+--- !u!114 &-7069782742856482728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8139927821039908489}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3004e3f10bb7394e9db430bf532e9b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
 --- !u!1 &8262685039801062879
 GameObject:
   m_ObjectHideFlags: 0
