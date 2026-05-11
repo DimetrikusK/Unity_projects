@@ -17,7 +17,18 @@ public class DetectCollisions : MonoBehaviour
     //Уничтожение снаряда и цели при столконовении
     private void OnTriggerEnter(Collider other) 
     {
-        Destroy(gameObject);        
+        if (other.CompareTag("Projectile"))
+    {
+        // Найти PlayerController и увеличить счёт
+        PlayerController player = FindAnyObjectByType<PlayerController>();
+        if (player != null)
+        {
+            player.score++;
+            Debug.Log($"Score = {player.score}");
+        }
+        
+        Destroy(gameObject);
         Destroy(other.gameObject);
+    }
     }
 }

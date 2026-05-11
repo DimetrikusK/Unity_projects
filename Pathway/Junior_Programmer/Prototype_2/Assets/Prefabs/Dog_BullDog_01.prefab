@@ -1388,6 +1388,7 @@ GameObject:
   - component: {fileID: 2806066717463610610}
   - component: {fileID: 4051467683222930270}
   - component: {fileID: 697255709642132712}
+  - component: {fileID: 8805749610124504059}
   m_Layer: 0
   m_Name: Dog_BullDog_01
   m_TagString: Untagged
@@ -1404,7 +1405,7 @@ Transform:
   m_GameObject: {fileID: 1837505803152160685}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0.13317437, y: 0.00000027189776, z: 18.996723}
+  m_LocalPosition: {x: 0.0707, y: 2.22175, z: 4.6}
   m_LocalScale: {x: 6.5, y: 6.5, z: 6.5}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1527,6 +1528,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3004e3f10bb7394e9db430bf532e9b7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DetectCollisions
+--- !u!54 &8805749610124504059
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1837505803152160685}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1885601657536661559
 GameObject:
   m_ObjectHideFlags: 0
